@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "name": "@min-pack/overlayfs-tools",
+  "version": "0.0.1",
+  "description": "Latest 'overlay' & 'fsck.overlay' linux x86|arm64 binary from 'kmxz/overlayfs-tools'",
+  "bin": {
+    "overlayfs-tools": "bin.sh",
+    "min-overlay": "bin.sh",
+    "min-fsck.overlay": "bin.fsck.sh",
+    "overlay": "bin.sh",
+    "fsck.overlay": "bin.fsck.sh"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "publish": "npm publish --access public output-gitignore/",
+    "build-publish": "dr-dev --rsl build publish"
+  },
+  "os": [ "linux" ],
+  "cpu": [ "x64", "arm64" ],
+  "config": {
+    "BUILD_GIT_TAG": "v2026.10",
+    "BUILD_SRC_URL": "https://github.com/kmxz/overlayfs-tools/archive/950d0cf35e4f917b6836565d76e38bcf7fcf2d5f.zip"
+  }
+}
