@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "name": "@min-pack/tini",
+  "version": "0.0.1",
+  "description": "Latest 'tini' ('docker-init') linux x64|arm64 binary from 'docker-engine'",
+  "bin": {
+    "min-tini": "bin.sh",
+    "tini": "bin.sh"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "publish": "npm publish --access public output-gitignore/",
+    "build-publish": "dr-dev --rsl build publish"
+  },
+  "os": [ "linux" ],
+  "cpu": [ "x64", "arm64" ]
+}
