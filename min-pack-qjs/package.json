@@ -2,7 +2,7 @@
   "private": true,
   "name": "@min-pack/qjs",
   "version": "0.0.1",
-  "description": "Latest 'qjs' & 'qjsc' linux x86|arm64 binary from 'bellard/quickjs'",
+  "description": "Latest 'qjs' & 'qjsc' linux x64|arm64 binary from 'bellard/quickjs'",
   "bin": {
     "min-qjs": "bin.sh",
     "min-qjsc": "bin.qjsc.sh",

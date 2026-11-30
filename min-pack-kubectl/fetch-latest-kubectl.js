@@ -1,5 +1,5 @@
 const { chmodSync } = require('node:fs')
-const { writeBuffer } = require('@dr-js/core/library/node/fs/File.js')
+const { writeBuffer, editTextSync } = require('@dr-js/core/library/node/fs/File.js')
 const { resetDirectory } = require('@dr-js/core/library/node/fs/Directory.js')
 const { modifyCopy } = require('@dr-js/core/library/node/fs/Modify.js')
 const { editPackageJSON } = require('@dr-js/core/library/node/module/PackageJSON.js')
@@ -29,7 +29,7 @@ runKit(async (kit) => {
       packageJSON[ 'config' ] = { RELEASE_NAME, KUBECTL_BIN_SHA256: bufferSha256Hex }
       return packageJSON
     }, kit.fromRoot('package.json'), kit.fromOutput(`kubectl-linux-${arch}/package.json`))
-    await modifyCopy(kit.fromRoot('README.arch.md'), kit.fromOutput(`kubectl-linux-${arch}/README.md`))
+    await editTextSync((string) => string.replaceAll('${arch}', arch), kit.fromRoot('README.arch.md'), kit.fromOutput(`kubectl-linux-${arch}/README.md`))
   }
 
   kit.stepLog(`prepare pkg "meta/"`)

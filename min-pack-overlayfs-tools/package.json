@@ -2,7 +2,7 @@
   "private": true,
   "name": "@min-pack/overlayfs-tools",
   "version": "0.0.1",
-  "description": "Latest 'overlay' & 'fsck.overlay' linux x86|arm64 binary from 'kmxz/overlayfs-tools'",
+  "description": "Latest 'overlay' & 'fsck.overlay' linux x64|arm64 binary from 'kmxz/overlayfs-tools'",
   "bin": {
     "overlayfs-tools": "bin.sh",
     "min-overlay": "bin.sh",

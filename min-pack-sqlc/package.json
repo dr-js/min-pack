@@ -2,7 +2,7 @@
   "private": true,
   "name": "@min-pack/sqlc",
   "version": "0.0.1",
-  "description": "Latest 'sqlc' linux x86|arm64 binary from 'sqlc-dev/sqlc'",
+  "description": "Latest 'sqlc' linux x64|arm64 binary from 'sqlc-dev/sqlc'",
   "bin": {
     "min-sqlc": "bin.sh",
     "sqlc": "bin.sh"

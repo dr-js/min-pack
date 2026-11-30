@@ -2,7 +2,7 @@
   "private": true,
   "name": "@min-pack/kubectl",
   "version": "0.1.0",
-  "description": "Latest 'kubectl' linux x86|arm64 binary from 'kubernetes.io'",
+  "description": "Latest 'kubectl' linux x64|arm64 binary from 'kubernetes.io'",
   "bin": {
     "min-kubectl": "bin.sh",
     "kubectl": "bin.sh"

@@ -1,4 +1,4 @@
-const { writeBuffer, writeText } = require('@dr-js/core/library/node/fs/File.js')
+const { writeBuffer, editTextSync } = require('@dr-js/core/library/node/fs/File.js')
 const { resetDirectory } = require('@dr-js/core/library/node/fs/Directory.js')
 const { modifyCopy, modifyRename } = require('@dr-js/core/library/node/fs/Modify.js')
 const { editPackageJSON } = require('@dr-js/core/library/node/module/PackageJSON.js')
@@ -34,7 +34,7 @@ runKit(async (kit) => {
       packageJSON[ 'config' ] = { RELEASE_NAME, SQLC_BIN_SHA256: bufferSha256Hex }
       return packageJSON
     }, kit.fromRoot('package.json'), kit.fromOutput(`sqlc-linux-${arch}/package.json`))
-    await modifyCopy(kit.fromRoot('README.arch.md'), kit.fromOutput(`sqlc-linux-${arch}/README.md`))
+    await editTextSync((string) => string.replaceAll('${arch}', arch), kit.fromRoot('README.arch.md'), kit.fromOutput(`sqlc-linux-${arch}/README.md`))
   }
 
   kit.stepLog(`prepare pkg "meta/"`)
