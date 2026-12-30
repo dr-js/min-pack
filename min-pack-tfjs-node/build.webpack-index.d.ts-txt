@@ -1,2 +1,0 @@
-import * as TFJS from './tfjs-types/transformers'
-export default TFJS // to match webpack commonjs2
